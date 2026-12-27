@@ -27,7 +27,7 @@ Shorts, Reels, TikTok, Kwai and others. A Chrome and Brave extension.
 | You run into | The extension |
 |---|---|
 | A Shorts shelf, a Reels tab or a short-video post | Hides it |
-| A link to a short video inside the site | Ignores the click, so you stay where you were |
+| A link to a Short, a Reel or similar, on any site, search results included | Ignores the click, so you stay where you were |
 | A direct address such as `/shorts/...` or `/reel/...` | Sends you to the home page of the site |
 | A site made of short videos (TikTok, Kwai, Likee, Douyin and others) | Takes you back to the previous page, or shows a one-line notice if there is none |
 | A short-video feed on a site it does not know | Sends you to the home page of the site |

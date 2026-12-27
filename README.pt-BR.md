@@ -27,7 +27,7 @@ Você instala uma vez e continua usando YouTube, Instagram e Facebook, só que s
 | Você encontra | A extensão |
 |---|---|
 | Prateleira de Shorts, aba Reels ou post de vídeo curto | Esconde |
-| Link de vídeo curto dentro do site | Ignora o clique, e você continua onde estava |
+| Link de Short, Reels ou parecido, em qualquer site, inclusive na busca do Google | Ignora o clique, e você continua onde estava |
 | Endereço direto, como `/shorts/...` ou `/reel/...` | Leva você para a home do site |
 | Site feito de vídeos curtos (TikTok, Kwai, Likee, Douyin e outros) | Volta para a página anterior, ou mostra um aviso de uma linha se não houver |
 | Feed de vídeo curto em um site que ela não conhece | Leva você para a home do site |
