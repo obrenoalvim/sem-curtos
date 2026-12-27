@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "action": { "type": "redirect", "redirect": { "extensionPath": "/pausa.html" } },
+    "condition": { "resourceTypes": ["main_frame"], "requestDomains": ["tiktok.com", "kwai.com", "kwai-video.com", "kw.ai", "snackvideo.com", "likee.video", "douyin.com", "iesdouyin.com", "kuaishou.com", "sv.shopee.com.br", "xiaohongshu.com", "rednote.com", "mojapp.in", "clapperapp.com", "coub.com", "reelshort.com", "dramabox.com"] }
+  },
+  {
+    "id": 2,
+    "action": { "type": "block" },
+    "condition": { "resourceTypes": ["sub_frame"], "requestDomains": ["tiktok.com", "kwai.com", "kwai-video.com", "kw.ai", "snackvideo.com", "likee.video", "douyin.com", "iesdouyin.com", "kuaishou.com", "sv.shopee.com.br", "xiaohongshu.com", "rednote.com", "mojapp.in", "clapperapp.com", "coub.com", "reelshort.com", "dramabox.com"] }
+  }
+]

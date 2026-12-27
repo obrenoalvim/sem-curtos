@@ -1,0 +1,4 @@
+a[href*="/reel/"],
+a[href*="/reels/"] {
+  display: none !important;
+}

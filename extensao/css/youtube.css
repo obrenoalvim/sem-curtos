@@ -1,0 +1,18 @@
+ytd-reel-shelf-renderer,
+ytm-reel-shelf-renderer,
+ytm-shorts-lockup-view-model,
+grid-shelf-view-model:has(a[href^="/shorts/"]),
+ytd-rich-section-renderer:has(a[href^="/shorts/"]),
+ytd-rich-item-renderer:has(a[href^="/shorts/"]),
+ytd-video-renderer:has(a[href^="/shorts/"]),
+ytd-grid-video-renderer:has(a[href^="/shorts/"]),
+ytd-compact-video-renderer:has(a[href^="/shorts/"]),
+ytd-notification-renderer:has(a[href^="/shorts/"]),
+yt-lockup-view-model:has(a[href^="/shorts/"]),
+ytm-video-with-context-renderer:has(a[href^="/shorts/"]),
+ytd-guide-entry-renderer:has(a[title="Shorts"]),
+ytd-mini-guide-entry-renderer:has(a[title="Shorts"]),
+ytm-pivot-bar-item-renderer:has(.pivot-shorts),
+yt-tab-shape[tab-title="Shorts"] {
+  display: none !important;
+}

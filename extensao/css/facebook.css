@@ -1,0 +1,6 @@
+a[href*="/reel/"],
+a[href*="/reels/"],
+a[href*="reels_tab"],
+[aria-posinset]:has(a[href*="/reel/"]) {
+  display: none !important;
+}

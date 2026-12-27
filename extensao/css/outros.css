@@ -1,0 +1,7 @@
+a[href$="/spotlight"],
+a[href*="/spotlight/"],
+a[href^="/clips"],
+a[href^="/clip-"],
+a[href$="/video/shorts"] {
+  display: none !important;
+}

@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Sem Curtos",
+  "version": "0.1.0",
+  "description": "Tira os vídeos curtos do caminho no YouTube, Instagram, Facebook, TikTok, Kwai e outros sites.",
+  "minimum_chrome_version": "120",
+  "icons": { "128": "icone.png" },
+  "permissions": ["declarativeNetRequest"],
+  "host_permissions": ["<all_urls>"],
+  "declarative_net_request": {
+    "rule_resources": [{ "id": "sites", "enabled": true, "path": "sites.json" }]
+  },
+  "web_accessible_resources": [{ "resources": ["pausa.html"], "matches": ["<all_urls>"] }],
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["regras.js", "bloqueio.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    },
+    { "matches": ["https://*.youtube.com/*"], "css": ["css/youtube.css"], "run_at": "document_start" },
+    { "matches": ["https://*.instagram.com/*"], "css": ["css/instagram.css"], "run_at": "document_start" },
+    { "matches": ["https://*.facebook.com/*"], "css": ["css/facebook.css"], "run_at": "document_start" },
+    {
+      "matches": ["https://*.snapchat.com/*", "https://*.vk.com/*", "https://*.vk.ru/*", "https://*.vkvideo.ru/*", "https://*.ok.ru/*"],
+      "css": ["css/outros.css"],
+      "run_at": "document_start"
+    }
+  ]
+}
