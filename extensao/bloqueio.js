@@ -1,4 +1,4 @@
-const regras = globalThis.semCurtos;
+const regras = globalThis.feedExit;
 const site = regras.siteDe(location.hostname);
 const noTopo = window === window.top;
 const FRACAO_MINIMA_DA_TELA = 0.6;

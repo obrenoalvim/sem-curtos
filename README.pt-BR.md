@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src=".github/logo.svg" alt="Logo do Sem Curtos" width="120" height="120">
+<img src=".github/logo.svg" alt="Logo do Feed Exit" width="120" height="120">
 
-# Sem Curtos
+# Feed Exit
 
 **Tira os vídeos curtos do seu caminho e deixa o resto do site em paz.**<br>
 Shorts, Reels, TikTok, Kwai e outros. Uma extensão para Chrome e Brave.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![GitHub stars](https://img.shields.io/github/stars/obrenoalvim/sem-curtos?style=flat&logo=github&color=3b82f6)](https://github.com/obrenoalvim/sem-curtos/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/obrenoalvim/feed-exit?style=flat&logo=github&color=3b82f6)](https://github.com/obrenoalvim/feed-exit/stargazers)
 [![Manifest V3](https://img.shields.io/badge/Manifest-V3-4285F4?logo=googlechrome&logoColor=white)](extensao/manifest.json)
 [![Chrome | Brave](https://img.shields.io/badge/Chrome_%7C_Brave-extens%C3%A3o-3b82f6)](#instalar)
 
@@ -40,7 +40,7 @@ Você instala uma vez e continua usando YouTube, Instagram e Facebook, só que s
 4. Clique em **Carregar sem compactação** e selecione a pasta `extensao`
 5. Recarregue as abas que já estavam abertas (F5)
 
-Quer o mesmo no celular? Veja o [**sem-curtos-android**](https://github.com/obrenoalvim/sem-curtos-android).
+Quer o mesmo no celular? Veja o [**feed-exit-android**](https://github.com/obrenoalvim/feed-exit-android).
 
 ## Como funciona
 
@@ -85,7 +85,7 @@ Abra uma issue com o endereço. Os padrões ficam em `extensao/regras.js`.
 
 ## Mais ferramentas do mesmo autor
 
-- [**sem-curtos-android**](https://github.com/obrenoalvim/sem-curtos-android): a mesma ideia para os apps do Instagram e do YouTube no Android.
+- [**feed-exit-android**](https://github.com/obrenoalvim/feed-exit-android): a mesma ideia para os apps do Instagram e do YouTube no Android.
 - [**youtube-media-keys-fix**](https://github.com/obrenoalvim/youtube-media-keys-fix): mantém as teclas de play e pause no vídeo do YouTube que você está assistindo.
 - [**smartPomodoro**](https://github.com/obrenoalvim/smartPomodoro): um Pomodoro que percebe quando você está trabalhando.
 

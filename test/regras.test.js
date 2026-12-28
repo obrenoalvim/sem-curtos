@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import "../extensao/regras.js";
 
-const regras = globalThis.semCurtos;
+const regras = globalThis.feedExit;
 
 test("reconhece links de vídeo curto", () => {
   for (const url of [

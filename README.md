@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src=".github/logo.svg" alt="Sem Curtos logo" width="120" height="120">
+<img src=".github/logo.svg" alt="Feed Exit logo" width="120" height="120">
 
-# Sem Curtos
+# Feed Exit
 
 **Takes short videos out of your way and leaves the rest of the site alone.**<br>
 Shorts, Reels, TikTok, Kwai and others. A Chrome and Brave extension.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![GitHub stars](https://img.shields.io/github/stars/obrenoalvim/sem-curtos?style=flat&logo=github&color=3b82f6)](https://github.com/obrenoalvim/sem-curtos/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/obrenoalvim/feed-exit?style=flat&logo=github&color=3b82f6)](https://github.com/obrenoalvim/feed-exit/stargazers)
 [![Manifest V3](https://img.shields.io/badge/Manifest-V3-4285F4?logo=googlechrome&logoColor=white)](extensao/manifest.json)
 [![Chrome | Brave](https://img.shields.io/badge/Chrome_%7C_Brave-extension-3b82f6)](#install)
 
@@ -20,7 +20,7 @@ Shorts, Reels, TikTok, Kwai and others. A Chrome and Brave extension.
 
 ---
 
-"Sem curtos" is Portuguese for "no shorts". You install the extension once and keep using YouTube, Instagram and Facebook without the short-video feed. It has no popup and nothing to configure.
+You install the extension once and keep using YouTube, Instagram and Facebook without the short-video feed. It has no popup and nothing to configure.
 
 ## What it does
 
@@ -40,7 +40,7 @@ Shorts, Reels, TikTok, Kwai and others. A Chrome and Brave extension.
 4. Click **Load unpacked** and select the `extensao` folder
 5. Reload the tabs you already had open (F5)
 
-Want the same on your phone? See [**sem-curtos-android**](https://github.com/obrenoalvim/sem-curtos-android).
+Want the same on your phone? See [**feed-exit-android**](https://github.com/obrenoalvim/feed-exit-android).
 
 ## How it works
 
@@ -85,7 +85,7 @@ Open an issue with the address. The patterns are in `extensao/regras.js`.
 
 ## More tools by the same author
 
-- [**sem-curtos-android**](https://github.com/obrenoalvim/sem-curtos-android): the same idea for the Instagram and YouTube apps on Android.
+- [**feed-exit-android**](https://github.com/obrenoalvim/feed-exit-android): the same idea for the Instagram and YouTube apps on Android.
 - [**youtube-media-keys-fix**](https://github.com/obrenoalvim/youtube-media-keys-fix): keeps the play and pause keys on the YouTube video you are watching.
 - [**smartPomodoro**](https://github.com/obrenoalvim/smartPomodoro): a Pomodoro timer that notices when you are working.
 

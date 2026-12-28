@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Sem Curtos",
+  "name": "Feed Exit",
   "version": "0.1.0",
   "description": "Tira os vídeos curtos do caminho no YouTube, Instagram, Facebook, TikTok, Kwai e outros sites.",
   "minimum_chrome_version": "120",

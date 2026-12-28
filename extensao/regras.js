@@ -12,7 +12,7 @@ const SITES = [
 const CAMINHO_SUSPEITO = /(^|\/)(shorts?|reels?|clips?|spotlight|short-?videos?)(\/|$)/i;
 const DURACAO_MAXIMA = 180;
 
-globalThis.semCurtos = {
+globalThis.feedExit = {
   siteDe: (host) => SITES.find((s) => s.dominios.some((d) => host === d || host.endsWith("." + d))),
   linkCurto(endereco) {
     const url = new URL(endereco);
