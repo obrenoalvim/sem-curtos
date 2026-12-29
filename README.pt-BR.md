@@ -27,6 +27,7 @@ Você instala uma vez e continua usando YouTube, Instagram e Facebook, só que s
 | Você encontra | A extensão |
 |---|---|
 | Prateleira de Shorts, aba Reels ou post de vídeo curto | Esconde |
+| Feed inicial ou Explorar do X, ou feed inicial, popular, all ou Explorar do Reddit | Esconde o feed. Busca, mensagens, perfis, comunidades e posts continuam |
 | Link de Short, Reels ou parecido, em qualquer site, inclusive na busca do Google | Ignora o clique, e você continua onde estava |
 | Endereço direto, como `/shorts/...` ou `/reel/...` | Leva você para a home do site |
 | Site feito de vídeos curtos (TikTok, Kwai, Likee, Douyin e outros) | Volta para a página anterior, ou mostra um aviso de uma linha se não houver |
@@ -47,12 +48,14 @@ Quer o mesmo no celular? Veja o [**feed-exit-android**](https://github.com/obren
 - **Padrões de endereço.** O `extensao/regras.js` lista os caminhos de vídeo curto do YouTube, Instagram, Facebook, Snapchat, VK, OK.ru, Rumble e ShareChat.
 - **Short aberto como vídeo normal.** O YouTube responde `/shorts/ID` com status 200 quando o vídeo é um Short e redireciona quando não é. A extensão faz essa pergunta em cada página `/watch`.
 - **Posts no feed.** No Instagram e no Facebook, ela esconde o post quando o vídeo está em pé e dura até 3 minutos.
+- **Feeds do X e do Reddit.** O `extensao/regras.js` lista os endereços de feed e o `extensao/css/feeds.css` esconde a lista de posts neles.
 - **Sites desconhecidos.** O endereço sozinho prova pouco, porque loja de roupa também usa `/shorts`. A extensão age quando um vídeo em pé, de até 3 minutos, ocupa 60% da altura da tela e o endereço parece de vídeo curto, ou quando a página encaixa um vídeo por vez.
 - **Sites inteiros.** O `extensao/sites.json` lista os domínios que ela bloqueia por completo.
 
 ## Limites
 
 - Testei no Brave com YouTube, Snapchat, TikTok, Kwai, Shopee Vídeo e Instagram sem login. As regras do feed eu conferi no Instagram e no Facebook logados, rodando o código na página. Os outros sites das listas eu não testei.
+- Ainda não vi as regras de feed do X e do Reddit rodando em uma conta logada.
 - Stories, clipes da Twitch e vídeos soltos no X, Reddit e LinkedIn continuam tocando.
 - O bloqueio do TikTok vale para o domínio todo, inclusive login e envio de vídeo.
 - Vídeos do YouTube incorporados por `youtube-nocookie.com` não são conferidos.

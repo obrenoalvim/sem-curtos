@@ -1,0 +1,17 @@
+html[data-feed-exit] [data-testid="primaryColumn"] section,
+html[data-feed-exit] main:not([role="main"]) > *,
+html[data-feed-exit] shreddit-feed,
+html[data-feed-exit] div.content[role="main"] > * {
+  display: none !important;
+}
+
+html[data-feed-exit] [data-testid="primaryColumn"]::after,
+html[data-feed-exit] main:not([role="main"])::before,
+html[data-feed-exit] div.content[role="main"]::before {
+  content: "Feed escondido pelo Feed Exit.";
+  display: block;
+  padding: 48px 16px;
+  text-align: center;
+  font: 16px system-ui, sans-serif;
+  color: #808890;
+}

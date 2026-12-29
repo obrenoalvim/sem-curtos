@@ -7,6 +7,7 @@ const irParaHome = () => location.replace(noTopo ? "/" : "about:blank");
 const irParaPausa = () => location.replace(chrome.runtime.getURL("pausa.html"));
 
 async function conferirPagina() {
+  document.documentElement.toggleAttribute("data-feed-exit", regras.feedAberto(location.href));
   if (regras.linkCurto(location.href)) return irParaHome();
   const id = regras.idDoYoutube(location.href);
   if (!id) return;

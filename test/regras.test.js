@@ -45,3 +45,36 @@ test("separa vídeo curto em pé dos demais", () => {
   assert.equal(regras.videoCurto({ videoWidth: 360, videoHeight: 640, duration: 1200 }), false);
   assert.equal(regras.videoCurto({ videoWidth: 360, videoHeight: 640, duration: Infinity }), false);
 });
+
+test("dá o id do vídeo só no youtube.com, www e m", () => {
+  assert.equal(regras.idDoYoutube("https://www.youtube.com/watch?v=dQw4w9WgXcQ"), "dQw4w9WgXcQ");
+  assert.equal(regras.idDoYoutube("https://m.youtube.com/watch?v=dQw4w9WgXcQ"), "dQw4w9WgXcQ");
+  assert.equal(regras.idDoYoutube("https://www.youtube.com/embed/dQw4w9WgXcQ"), "dQw4w9WgXcQ");
+  assert.equal(regras.idDoYoutube("https://music.youtube.com/watch?v=dQw4w9WgXcQ"), null);
+  assert.equal(regras.idDoYoutube("https://studio.youtube.com/watch?v=dQw4w9WgXcQ"), null);
+  assert.equal(regras.idDoYoutube("https://notyoutube.com/watch?v=dQw4w9WgXcQ"), null);
+});
+
+test("esconde só os feeds do X e do Reddit", () => {
+  for (const url of [
+    "https://x.com/home",
+    "https://twitter.com/home",
+    "https://x.com/explore/tabs/for-you",
+    "https://www.reddit.com/",
+    "https://www.reddit.com/?feed=home",
+    "https://old.reddit.com/new/",
+    "https://www.reddit.com/r/popular/",
+    "https://www.reddit.com/r/all/top/",
+  ]) assert.equal(regras.feedAberto(url), true, url);
+  for (const url of [
+    "https://x.com/messages",
+    "https://x.com/search?q=home",
+    "https://x.com/homeassistant",
+    "https://x.com/jack/status/20",
+    "https://www.reddit.com/r/brasil/",
+    "https://www.reddit.com/r/allthingsdnd/",
+    "https://www.reddit.com/r/brasil/comments/abc/titulo/",
+    "https://www.reddit.com/search/?q=new",
+    "https://netflix.com/",
+  ]) assert.equal(regras.feedAberto(url), false, url);
+});

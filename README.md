@@ -27,6 +27,7 @@ You install the extension once and keep using YouTube, Instagram and Facebook wi
 | You run into | The extension |
 |---|---|
 | A Shorts shelf, a Reels tab or a short-video post | Hides it |
+| The home or explore feed on X, or the home, popular, all or explore feed on Reddit | Hides the feed. Search, messages, profiles, communities and posts keep working |
 | A link to a Short, a Reel or similar, on any site, search results included | Ignores the click, so you stay where you were |
 | A direct address such as `/shorts/...` or `/reel/...` | Sends you to the home page of the site |
 | A site made of short videos (TikTok, Kwai, Likee, Douyin and others) | Takes you back to the previous page, or shows a one-line notice if there is none |
@@ -47,12 +48,14 @@ Want the same on your phone? See [**feed-exit-android**](https://github.com/obre
 - **Address patterns.** `extensao/regras.js` lists the short-video paths of YouTube, Instagram, Facebook, Snapchat, VK, OK.ru, Rumble and ShareChat.
 - **Shorts opened as regular videos.** YouTube answers `/shorts/ID` with status 200 when the video is a Short and redirects when it is not. The extension asks that question for each `/watch` page.
 - **Posts in the feed.** On Instagram and Facebook it hides a post when its video is vertical and lasts up to 3 minutes.
+- **Feeds on X and Reddit.** `extensao/regras.js` lists the feed addresses and `extensao/css/feeds.css` hides the list of posts on them.
 - **Unknown sites.** A short address alone proves little, since clothing stores use `/shorts` too. The extension acts when a vertical video of up to 3 minutes fills 60% of the screen height and the address looks like a short-video one, or the page snaps from one video to the next.
 - **Whole sites.** `extensao/sites.json` lists the domains it blocks in full.
 
 ## Limits
 
 - Tested on Brave with YouTube, Snapchat, TikTok, Kwai, Shopee Video and logged-out Instagram. I checked the feed rules on logged-in Instagram and Facebook by running them in the page. I have not tried the other sites on the lists.
+- I have not seen the X and Reddit feed rules running on a logged-in account yet.
 - Stories, Twitch clips and loose videos on X, Reddit and LinkedIn still play.
 - Blocking TikTok covers the whole domain, including login and uploads.
 - YouTube videos embedded through `youtube-nocookie.com` are not checked.

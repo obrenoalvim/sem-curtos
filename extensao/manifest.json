@@ -21,6 +21,7 @@
     { "matches": ["https://*.youtube.com/*"], "css": ["css/youtube.css"], "run_at": "document_start" },
     { "matches": ["https://*.instagram.com/*"], "css": ["css/instagram.css"], "run_at": "document_start" },
     { "matches": ["https://*.facebook.com/*"], "css": ["css/facebook.css"], "run_at": "document_start" },
+    { "matches": ["https://*.x.com/*", "https://*.twitter.com/*", "https://*.reddit.com/*"], "css": ["css/feeds.css"], "run_at": "document_start" },
     {
       "matches": ["https://*.snapchat.com/*", "https://*.vk.com/*", "https://*.vk.ru/*", "https://*.vkvideo.ru/*", "https://*.ok.ru/*"],
       "css": ["css/outros.css"],
