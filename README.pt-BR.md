@@ -16,6 +16,8 @@ Shorts, Reels, TikTok, Kwai e outros. Uma extensão para Chrome e Brave.
 
 [O que faz](#o-que-faz) · [Instalar](#instalar) · [Como funciona](#como-funciona) · [Limites](#limites) · [Testes](#testes) · [Perguntas frequentes](#perguntas-frequentes)
 
+<img src=".github/social-preview.png" alt="feed-exit: The site stays. Short videos leave." width="860">
+
 </div>
 
 ---
